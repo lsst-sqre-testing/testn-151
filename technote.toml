@@ -1,0 +1,23 @@
+[technote]
+id = "TESTN-151"
+series_id = "TESTN"
+canonical_url = "https://testn-151.lsst.io"
+github_url = "https://github.com/lsst-sqre-testing/testn-151"
+github_default_branch = "main"
+date_created = 2025-06-09T13:29:05Z
+organization.name = "Vera C. Rubin Observatory"
+organization.ror = "https://ror.org/048g3cy84"
+license.id = "CC-BY-4.0"
+
+[technote.status]
+state = "draft"
+
+[[technote.authors]]
+name.given = "Yousuke"
+name.family = "Utsumi"
+internal_id = "utsumiy"
+orcid = "https://orcid.org/0000-0001-6161-8988"
+[[technote.authors.affiliations]]
+name = "National Astronomical Observatory of Japan"
+internal_id = "NAOJ-Chile"
+address = "Chile Observatory, Los Abedules 3085, Vitacura, Santiago, Chile"
